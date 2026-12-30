@@ -11,3 +11,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=anathemoid&color=d90429&style=for-the-badge&label=⛓" alt="views" />
 </p>
+<br>
+<p align="center">
+  <sub>feel free to text me</sub>
+</p>
