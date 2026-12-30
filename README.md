@@ -1,5 +1,5 @@
 <p align="center">
-  ──────────   ──────────
+   · · ─────── · ♠ · ─────── · ·
 </p>
 <p align="center">
 <img width="166" height="278" alt="persona5-goro-akechi-gifs" src="https://github.com/user-attachments/assets/d2d9da82-08f5-4989-8ea3-48765beb72b3" />
